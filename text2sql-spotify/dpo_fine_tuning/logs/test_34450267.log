@@ -1,0 +1,2 @@
+No checkpoint found. Starting training from scratch.
+resume_from_checkpoint: None

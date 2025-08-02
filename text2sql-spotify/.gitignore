@@ -1,0 +1,7 @@
+llm/exp_result/
+llm/run/*.err
+llm/run/*.out
+*db
+*.out
+*.err
+*.txt

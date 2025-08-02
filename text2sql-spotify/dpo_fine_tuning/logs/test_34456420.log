@@ -1,0 +1,4 @@
+Found checkpoint. Resuming training from: /work/pi_wenlongzhao_umass_edu/29/users/azheng/text2sql-spotify/dpo_fine_tuning/beta_3e-1/lr_1e-3/checkpoint-2000
+resume_from_checkpoint: /work/pi_wenlongzhao_umass_edu/29/users/azheng/text2sql-spotify/dpo_fine_tuning/beta_3e-1/lr_1e-3/checkpoint-2000
+{'train_runtime': 42.7101, 'train_samples_per_second': 1498.476, 'train_steps_per_second': 46.827, 'train_loss': 2.3106324380782172e-05, 'epoch': 7.88}
+Final model saved to /work/pi_wenlongzhao_umass_edu/29/users/azheng/text2sql-spotify/dpo_fine_tuning/beta_3e-1/lr_1e-3/final_model
